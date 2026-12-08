@@ -619,6 +619,7 @@
       <main class="screen work">
         <div class="ex-head"><h1>${esc(ex.name)}</h1><p class="target">${esc(ex.target)}</p></div>
         ${visual(ex)}
+        ${ex.warn ? `<p class="warn">${esc(ex.warn)}</p>` : ''}
         <div class="set-line">
           <div class="stat">
             <span class="k">Série</span>
@@ -684,13 +685,14 @@
           <h1>${esc(ex.name)}</h1><p class="target">${esc(ex.target)}</p>
         </div>
         ${visual(ex)}
+        ${ex.warn && !started ? `<p class="warn">${esc(ex.warn)}</p>` : ''}
         ${ring(started ? run.endsAt - Date.now() : total, total, 'hold')}
         <p class="next-mini">${started ? afterHint('À 0') : 'Mets-toi en position, puis lance le chrono'}</p>
       </main>
       <footer class="actions">
         ${started
           ? `<button class="btn btn-xl btn-secondary" data-action="next">${last ? 'Terminer ✓' : done}</button>`
-          : `<button class="btn btn-xl btn-primary" data-action="timer-start">▶ Lancer · ${st.timed} s</button>`}
+          : `<button class="btn btn-xl btn-primary" data-action="timer-start">▶ Lancer · ${fmtDur(st.timed)}</button>`}
         ${backButton(back)}
       </footer>`;
   }

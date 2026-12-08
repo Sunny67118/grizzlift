@@ -194,6 +194,95 @@ window.GRIZZLIFT_DATA = {
     },
 
     {
+      id: 'reathle',
+      emoji: '🩹',
+      subtitle: 'Soléaire, Quadris sans pincement, Fessiers & Proprio',
+      tag: 'Rééduc',
+      title: 'Réathlé jambe',
+      estimatedTime: '~50 min',
+      icon: 'legs',
+      mode: 'sets',
+      // Zéro impact. Règle des 24 h : douleur ≤ 2/10 pendant, aucun gonflement du genou le lendemain.
+      // Genou jamais verrouillé (graisse de Hoffa). Si la règle n'est pas respectée : revenir au palier précédent.
+      exercises: [
+        {
+          id: 'velo_echauffement', name: 'Vélo — échauffement', target: 'Mise en route genou & cheville',
+          icon: 'cardio', sets: 1, reps: '8 min', rest: 30, duration: 480,
+          warn: 'Règle des 24 h : douleur ≤ 2/10, aucun gonflement demain. Selle assez basse pour ne jamais tendre la jambe à fond.',
+          info: {
+            action: 'Résistance légère, 80-90 tr/min, genou encore fléchi (~25°) en bas du coup de pédale.',
+            focus: 'Pédalage rond et souple, juste pour chauffer l’articulation.',
+            avoid: 'Selle trop haute (verrouillage du genou) ou résistance forte.'
+          }
+        },
+        {
+          id: 'equilibre_unipodal', name: 'Équilibre sur une jambe', target: 'Proprioception cheville & genou',
+          icon: 'stretch', sets: 3, reps: '30 s / jambe', rest: 30,
+          info: {
+            action: 'Debout pieds nus sur une jambe, genou d’appui légèrement fléchi, bassin horizontal.',
+            focus: 'Garde la voûte plantaire active et le genou dans l’axe du 2e orteil. Progression : yeux fermés, puis coussin instable, puis tourner la tête / passes de balle.',
+            avoid: 'Genou tendu verrouillé ou qui rentre vers l’intérieur. Aucun saut.'
+          }
+        },
+        {
+          id: 'mollets_assis', name: 'Mollets assis (soléaire)', target: 'Soléaire — protège le tibia',
+          icon: 'legs', sets: 4, reps: '12 lentes', rest: 60,
+          info: {
+            action: 'Assis, genoux à 90°, avant des pieds sur une cale, charge sur les cuisses (machine ou haltères).',
+            focus: 'Tempo 3 s montée, 2 s pause en haut, 3 s descente. Monte la charge par petits paliers d’une semaine à l’autre.',
+            avoid: 'Rebondir en bas ou aller vite : c’est le contrôle qui soigne la périostite.'
+          }
+        },
+        {
+          id: 'spanish_squat', name: 'Spanish squat isométrique', target: 'Quadriceps sans pincement',
+          icon: 'legs', sets: 4, reps: '45 sec', rest: 75, duration: 45,
+          warn: 'Profondeur ajustée pour rester ≤ 2/10 au genou.',
+          info: {
+            action: 'Gros élastique fixé à un poteau, passé derrière les genoux ; recule pour le tendre puis assieds-toi en arrière, tibias verticaux, genoux ~60°.',
+            focus: 'Pousse dans les talons, buste droit, cuisses qui brûlent. L’isométrie calme la douleur du genou.',
+            avoid: 'Tibias qui avancent au-dessus des orteils ou descendre jusqu’à la douleur.'
+          }
+        },
+        {
+          id: 'leg_press_reathle', image: 'leg_press.webp', name: 'Leg press amplitude contrôlée', target: 'Quadriceps, Fessiers',
+          icon: 'legs', sets: 3, reps: '12 reps', rest: 90,
+          info: {
+            action: 'Pieds largeur d’épaules un peu hauts sur le plateau, charge modérée. Amplitude de 90° à ~20° de flexion.',
+            focus: 'Tempo 3 s descente, 1 s pause, poussée contrôlée. Stoppe avant que la jambe soit tendue.',
+            avoid: 'Verrouiller le genou en haut : c’est ce qui pince la graisse de Hoffa.'
+          }
+        },
+        {
+          id: 'hip_thrust_reathle', image: 'hip_thrust.webp', name: 'Hip thrust', target: 'Grand fessier',
+          icon: 'legs', sets: 3, reps: '12 reps', rest: 75,
+          info: {
+            action: 'Haut du dos sur le banc, pieds à plat, genoux à 90° en haut du mouvement.',
+            focus: 'Pause 2 s en haut en serrant fort les fessiers. Progression : version sur une jambe.',
+            avoid: 'Cambrer ou pousser avec les lombaires.'
+          }
+        },
+        {
+          id: 'marche_laterale', name: 'Marche latérale élastique', target: 'Moyen fessier — axe du genou',
+          icon: 'legs', sets: 3, reps: '12 pas / côté', rest: 45,
+          info: {
+            action: 'Mini-bande au-dessus des genoux (puis aux chevilles), demi-squat léger, buste droit.',
+            focus: 'Petits pas latéraux, la tension ne se relâche jamais, genoux poussés vers l’extérieur.',
+            avoid: 'Pieds qui se touchent ou genoux qui rentrent.'
+          }
+        },
+        {
+          id: 'inversion_cheville', name: 'Inversion cheville élastique', target: 'Tibial postérieur — face interne du tibia',
+          icon: 'legs', sets: 3, reps: '15 / pied', rest: 45,
+          info: {
+            action: 'Assis, élastique fixé sur le côté extérieur, autour de l’avant du pied.',
+            focus: 'Tourne la plante du pied vers l’intérieur contre l’élastique, retour lent en 3 s.',
+            avoid: 'Faire tourner la jambe au lieu de la cheville.'
+          }
+        }
+      ]
+    },
+
+    {
       id: 'fullbody',
       emoji: '⚡',
       subtitle: 'Ski erg, Pompes, Rameur & Gainage',

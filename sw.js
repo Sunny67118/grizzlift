@@ -4,7 +4,7 @@
  * (en moins de 3 s), sinon la copie en cache prend le relais (salle sans réseau).
  * Les images d'exercice sont toutes mises en cache dès l'installation (liste IMAGES).
  */
-const CACHE = 'grizzlift-v19';
+const CACHE = 'grizzlift-v20';
 const CORE = [
   './',
   './index.html',
